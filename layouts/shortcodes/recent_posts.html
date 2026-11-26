@@ -1,0 +1,8 @@
+{{ $pages := where .Site.RegularPages "Section" "blog" | first 5 }}
+<ul>
+    {{ range $pages }}
+    <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ .Date.Format "Jan 02, 2006" }})
+    </li>
+    {{ end }}
+</ul>

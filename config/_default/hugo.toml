@@ -1,11 +1,11 @@
-title = "Coltin's Blog"
+title = "Coltin"
 baseURL = "https://wi.zard.work/"
 theme="hugo-coder"
 
 languageCode = "en-us"
 defaultcontentlanguage = "en-us"
 
-paginate = 20
+pagination.pagerSize = 20
 # pygmentsstyle = "b2"
 pygmentscodefences = true
 pygmentscodefencesguesssyntax = false
@@ -13,10 +13,14 @@ pygmentsUseClasses = false
 
 [params] # theme parameters
     author = "Coltin Caverhill"
-    info = "Software Engineer, Hero"
+    info = "Manager, Software Engineering"
     description = "Coltins personal website"
-    keywords = "blog,developer,personal"
+    keywords = "blog,developer,personal,manager,leader,kindness"
     avatarurl = "image/avatar.jpg"
+    showReadingTime = true
+    ShowToc = true
+    ShowBreadCrumbs = true
+    ShowCodeCopyButtons = true
 
     footercontent = "Tomorrows limitations are defined today"
     fixedbarContent = ""
@@ -48,22 +52,57 @@ pygmentsUseClasses = false
 
 # Social links
 [[params.social]]
+    name = "Lead Kindly"
+    icon = "fa fa-newspaper"
+    weight = 1
+    url = "https://coltino.substack.com/"
+
+[[params.social]]
     name = "Github"
     icon = "fab fa-github"
-    weight = 1
-    url = "https://github.com/coltin/"
-[[params.social]]
-    name = "Twitter"
-    icon = "fab fa-twitter"
     weight = 2
+    url = "https://github.com/coltin/"
+
+[[params.social]]
+    name = "Twitter (inactive)"
+    icon = "fab fa-twitter"
+    weight = 3
     url = "https://twitter.com/coltinc/"
 
 # Menu links
-[[menu.main]]
-    name = "Blog"
-    weight = 1
-    url  = "posts"
-#[[menu.main]]
-#    name = "About"
-#    weight = 2
-#    url = "about"
+[menu]
+    [[menu.main]]
+        identifier = "home"
+        name = "Home"
+        url = "/"
+        weight = 1
+
+    [[menu.main]]
+        identifier = "course"
+        name = "Course"
+        url = "/course/"
+        weight = 2
+
+    [[menu.main]]
+        identifier = "leadkindly"
+        name = "Lead Kindly"
+        url = "https://coltino.substack.com/"
+        weight = 3
+
+    [[menu.main]]
+        identifier = "about"
+        name = "About"
+        url = "/about/"
+        weight = 5
+
+    [[menu.main]]
+        identifier = "blog"
+        name = "Blog"
+        url = "/posts/"
+        weight = 4
+
+    [[menu.main]]
+        identifier = "contact"
+        name = "Contact"
+        url = "/contact/"
+        weight = 6
